@@ -39,7 +39,7 @@ export default function Reserve() {
               <MessageCircle size={12} className="text-[#B8976A]" /> LINE Official
             </p>
             <p className="text-stone-800 text-base font-light mb-1">@yoshino.bkk</p>
-            <p className="text-stone-500 text-sm mb-6 font-light">ติดต่อเพื่อเช็คว่างและยืนยันการจอง</p>
+            <p className="text-[#B8976A] text-xs tracking-[0.15em] uppercase font-light mb-6">Main reservation channel</p>
             <a href="https://lin.ee/8umNZgn" target="_blank" rel="noreferrer"
               className="inline-flex items-center gap-2.5 bg-stone-900 text-white text-[11px] tracking-[0.3em] uppercase font-light px-8 py-3.5 hover:bg-[#B8976A] transition-all duration-300">
               <MessageCircle size={12} /> Add on LINE
