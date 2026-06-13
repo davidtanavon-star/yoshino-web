@@ -7,7 +7,7 @@ const COURSES = [
     label: 'Course I',
     total: '14 Courses',
     price: '4,500',
-    img: '/menu1.jpg',
+    img: '/menu1.webp',
     imgPos: 'center 45%',
     items: [
       { name: 'Appetizer',    qty: 1 },
@@ -25,7 +25,7 @@ const COURSES = [
     label: 'Course II',
     total: '17 Courses',
     price: '8,000',
-    img: '/menu2.jpg',
+    img: '/menu2.webp',
     imgPos: 'center center',
     signature: true,
     items: [

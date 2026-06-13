@@ -1,16 +1,16 @@
 const PHOTOS = [
-  '/gallery1.jpg',
-  '/uni.jpg',
-  '/chef-hands.jpg',
-  '/gallery2.jpg',
-  '/seafood.jpg',
-  '/gallery3.jpg',
-  '/sushi.jpg',
-  '/img41.jpg',
-  '/gallery4.jpg',
-  '/table-setting.jpg',
-  '/gallery5.jpg',
-  '/gallery6.jpg',
+  '/gallery1.webp',
+  '/uni.webp',
+  '/chef-hands.webp',
+  '/gallery2.webp',
+  '/seafood.webp',
+  '/gallery3.webp',
+  '/sushi.webp',
+  '/img41.webp',
+  '/gallery4.webp',
+  '/table-setting.webp',
+  '/gallery5.webp',
+  '/gallery6.webp',
 ]
 
 export default function Gallery() {
@@ -33,6 +33,7 @@ export default function Gallery() {
               <img
                 src={src}
                 alt=""
+                loading={i < 4 ? 'eager' : 'lazy'}
                 className="w-full h-full object-cover hover:scale-[1.05] transition-transform duration-700"
               />
             </div>

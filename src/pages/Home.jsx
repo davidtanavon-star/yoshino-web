@@ -2,21 +2,21 @@ import { Link } from 'react-router-dom'
 
 const STORY = [
   {
-    img: '/s1.jpg',
+    img: '/s1.webp',
     imgSide: 'right',
     eyebrow: 'The Name',
     title: 'Yoshino\n吉野',
     body: 'Yoshino is an ancient mountainous region in Nara, Japan — revered for centuries through poetry, season, and silence.\n\nThe name carries the spirit of impermanence and beauty. We bring that same reverence to every ingredient, every cut, every moment at the counter.',
   },
   {
-    img: '/img41.jpg',
+    img: '/img41.webp',
     imgSide: 'left',
     eyebrow: 'The Counter',
     title: 'The Hinoki\nCounter',
     body: 'Yoshino sits beside a serene private pool at Marriott Executive Apartments, Sukhumvit 49 — a setting of quiet beauty, removed from the pace of the city.\n\nThe counter is crafted from pristine hinoki cypress — a wood chosen for its warmth, its subtle fragrance, and its deep roots in Japanese bathing and dining culture. Seats are few. The space is intimate.\n\nBeyond the counter, the still water of the pool catches the evening light. It is a view that asks you to slow down — and simply be present.',
   },
   {
-    img: '/seafood.jpg',
+    img: '/seafood.webp',
     imgPos: 'center 60%',
     imgSide: 'right',
     eyebrow: 'The Ingredients',
@@ -24,7 +24,7 @@ const STORY = [
     body: 'We source exclusively from Toyosu Market, Tokyo — the world\'s most celebrated wholesale fish market.\n\nBluefin tuna. Hokkaido uni. Live Ise lobster. Seasonal fish flown in fresh, prepared only on the day. Nothing prepared in advance. Nothing compromised.',
   },
   {
-    img: '/chef-hands.jpg',
+    img: '/chef-hands.webp',
     imgSide: 'left',
     eyebrow: 'The Chef',
     title: 'Masahiro\nHayashi',
@@ -38,7 +38,7 @@ export default function Home() {
 
       {/* ── HERO ── */}
       <section className="relative h-screen overflow-hidden">
-        <img src="/hero.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/hero.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/45" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <p className="text-white/50 text-[10px] tracking-[0.55em] uppercase mb-10">Omakase · Bangkok</p>
@@ -93,6 +93,7 @@ export default function Home() {
               src={s.img}
               alt=""
               className="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-1000"
+              loading="lazy"
               style={{ minHeight: '520px', objectPosition: s.imgPos || 'center' }}
             />
           </div>
@@ -116,7 +117,7 @@ export default function Home() {
 
       {/* ── CLOSING CTA ── */}
       <section className="relative py-36 md:py-48 overflow-hidden">
-        <img src="/gallery1.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/gallery1.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative text-center px-6">
           <p className="text-white/50 text-[10px] tracking-[0.5em] uppercase mb-8">Now Accepting Reservations</p>
