@@ -117,7 +117,7 @@ export default function Home() {
 
       {/* ── CLOSING CTA ── */}
       <section className="relative py-36 md:py-48 overflow-hidden">
-        <img src="/gallery1.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/cta-bg.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative text-center px-6">
           <p className="text-white/50 text-[10px] tracking-[0.5em] uppercase mb-8">Now Accepting Reservations</p>
