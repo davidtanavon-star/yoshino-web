@@ -1,7 +1,7 @@
 const PHOTOS = [
   '/gallery1.webp',
   '/uni.webp',
-  '/chef-hands.webp',
+  '/gallery-new.webp',
   '/gallery2.webp',
   '/seafood.webp',
   '/gallery3.webp',

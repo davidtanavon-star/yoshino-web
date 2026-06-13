@@ -39,7 +39,7 @@ function Nav() {
             alt="Yoshino 吉野"
             className="w-auto transition-all duration-500"
             style={{
-              height: transparent ? '68px' : '52px',
+              height: transparent ? '80px' : '62px',
               filter: transparent ? 'invert(1) brightness(2)' : 'none',
             }}
           />
