@@ -65,8 +65,8 @@ export default function Reserve() {
             <p className="text-[11px] tracking-[0.4em] uppercase text-stone-500 mb-5 flex items-center gap-3">
               <Mail size={12} className="text-[#B8976A]" /> Email
             </p>
-            <a href="mailto:sushiyoshino.bkk@gmail.com" className="text-stone-700 text-base font-light hover:text-[#B8976A] transition-colors">
-              sushiyoshino.bkk@gmail.com
+            <a href="mailto:booking@sushiyoshino.com" className="text-stone-700 text-base font-light hover:text-[#B8976A] transition-colors">
+              booking@sushiyoshino.com
             </a>
           </div>
 
